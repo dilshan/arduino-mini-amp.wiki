@@ -61,7 +61,7 @@ All resistors used are **±5% tolerance** types. To minimize PCB size, SMD compo
 | :---: | :--- | :---: | :---: | :--- | :--- |
 | D1 | 1N5401 Rectifier Diode | DO-201 | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c3K3ty0r) | [Datasheet](https://www.vishay.com/docs/88516/1n5400.pdf) |
 | D2, D3 | LL4148 Switching Diode | SOD-80 | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c3Qk0urz) | [Datasheet](https://www.vishay.com/docs/85557/ll4148.pdf) |
-| D4 | M7 Rectifier | SMA | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c4F9zw0R) | [Datasheet](https://www.topdiode.com/pdf/M1-M7.pdf) |
+| D4 | M7 Rectifier Diode | SMA | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c4F9zw0R) | [Datasheet](https://www.topdiode.com/pdf/M1-M7.pdf) |
 | Q1 | BC858 PNP Transistor | SOT-23 | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c3jR4FWR) | [Datasheet](https://www.onsemi.com/pdf/datasheet/bc856bwt1-d.pdf) |
 | Q2-Q4 | BC817 NPN Transistor | SOT-23 | 3 | [AliExpress](https://s.click.aliexpress.com/e/_c3OMbmxV) | [Datasheet](https://www.onsemi.com/download/data-sheet/pdf/bc817-40w-d.pdf) |
 
