@@ -6,7 +6,7 @@ The Arduino Mini Amplifier PCB is designed using KiCad.
 
 **Bottom side of the PCB**
 
-![PCB bottom view](images/mini-amp-pcb-top.png)
+![PCB bottom view](images/mini-amp-pcb-bottom.png)
 
 ## PCB Specifications
 
