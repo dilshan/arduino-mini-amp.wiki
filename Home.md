@@ -9,7 +9,6 @@ The project is built around the Arduino Nano V3 microcontroller, which acts as t
 
 ### Content
 
-* [Home](/dilshan/arduino-mini-amp/wiki)
 * [Bill of materials](/dilshan/arduino-mini-amp/wiki/Bill-of-materials)
 * [Printed circuit board](/dilshan/arduino-mini-amp/wiki/Printed-circuit-board)
 * [Soldering and assembling](/dilshan/arduino-mini-amp/wiki/Soldering-and-assembling)
