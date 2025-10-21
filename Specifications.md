@@ -26,6 +26,9 @@ It is built around the *Yamaha* YDA138 digital amplifier IC and the *Philips* TD
 ## Thermal Performance
 
 Thanks to the efficiency of the Class-D power amplifier, this board typically operates **without the need for heatsinks** under normal listening levels.  
+
+![Thermal image of the PCB](images/mini-amp-heatmap.jpg)
+
 However, if the amplifier is driven continuously at maximum volume or used in enclosed spaces, optional heatsinks may be attached to improve thermal dissipation.
 
 **Note:** The specifications above are based on standard operating conditions (12V DC input, 8Ω load). Actual performance may vary depending on speaker impedance, power supply quality, and enclosure design.
