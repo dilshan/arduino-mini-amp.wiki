@@ -48,7 +48,7 @@ This prevents any risk of damage to connected components during flashing.
 
 ## Assembly Tips
 
-- Use a *temperature-controlled soldering iron* (around 330–350 °C for leaded solder).  
+- Use a *temperature-controlled soldering iron* (around 330°C – 350°C for leaded solder).  
 - Apply flux to improve solder wetting and reduce oxidation.  
 - Inspect all joints under good lighting or a magnifier to ensure solid connections.  
 - After assembly, **check power lines** for short circuits before powering up the board.  
