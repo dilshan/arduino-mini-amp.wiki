@@ -2,7 +2,7 @@ The Arduino Mini Amplifier firmware is developed using the *[Arduino framework](
 
 ## Obtaining the Firmware
 
-The complete source code for the firmware is available in the [`arduino-amp-firmware`](../arduino-amp-firmware) directory of this repository.  
+The complete source code for the firmware is available in the [`arduino-amp-firmware`](/dilshan/arduino-mini-amp/tree/master/arduino-amp-firmware) directory of this repository.  
 You can also download pre-compiled firmware packages from the [Releases](https://github.com/dilshan/arduino-mini-amp/releases) section.
 
 ## Development Environment
