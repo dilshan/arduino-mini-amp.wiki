@@ -1,9 +1,9 @@
-The Arduino Mini Amplifier firmware is developed using the *Arduino framework* under *PlatformIO*. It provides all embedded control functions, including audio source switching, tone adjustment, stereo enhancement, and communication with the display and user interface.
+The Arduino Mini Amplifier firmware is developed using the *[Arduino framework](https://docs.platformio.org/en/latest/frameworks/arduino.html)* under *[PlatformIO](https://platformio.org/)*. It provides all embedded control functions, including audio source switching, tone adjustment, stereo enhancement, and communication with the display and user interface.
 
 ## Obtaining the Firmware
 
 The complete source code for the firmware is available in the [`arduino-amp-firmware`](../arduino-amp-firmware) directory of this repository.  
-You can also download pre-compiled firmware packages from the [Releases](../../releases) section.
+You can also download pre-compiled firmware packages from the [Releases](https://github.com/dilshan/arduino-mini-amp/releases) section.
 
 ## Development Environment
 
