@@ -41,7 +41,7 @@ Follow the recommended order below to assemble the board safely and efficiently.
 
 Before flashing the firmware:
 - Disconnect the Arduino Nano from the amplifier board.
-- Upload the firmware using *PlatformIO* or *Arduino IDE* (check firmware section for more details).
+- Upload the firmware using *PlatformIO* or *Arduino IDE* (check [firmware section](/firmware) for more details).
 - After programming, reconnect it to the amplifier PCB.
 
 This prevents any risk of damage to connected components during flashing.
