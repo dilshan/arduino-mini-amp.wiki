@@ -14,8 +14,6 @@ All resistors used are **±5% tolerance** types. To minimize PCB size, SMD compo
 | U7 | AC6939 Bluetooth Audio Module | THT | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c31MTyO3) | — |
 | DS1 | WC1602A 16x2 LCD Display (Blue) | THT | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c4BtsK3z) | [Datasheet](https://www.waveshare.com/datasheet/LCD_en_PDF/LCD1602.pdf) |
 
-***
-
 ## Passive Components
 
 ### Capacitors
@@ -57,8 +55,6 @@ All resistors used are **±5% tolerance** types. To minimize PCB size, SMD compo
 | R32, R33 | 4.7KΩ | SMD 0805 | 2 | [AliExpress](https://s.click.aliexpress.com/e/_c3uDSpkb) |
 | RV1 | 50KΩ Potentiometer (TC33X-2-503E) | SMD | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c4C5V9X1) |
 
-***
-
 ## Semiconductors
 
 | Reference | Description | Package | Qty | Link | Datasheet |
@@ -69,8 +65,6 @@ All resistors used are **±5% tolerance** types. To minimize PCB size, SMD compo
 | Q1 | BC858 PNP Transistor | SOT-23 | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c3jR4FWR) | [Datasheet](https://www.onsemi.com/pdf/datasheet/bc856bwt1-d.pdf) |
 | Q2-Q4 | BC817 NPN Transistor | SOT-23 | 3 | [AliExpress](https://s.click.aliexpress.com/e/_c3OMbmxV) | [Datasheet](https://www.onsemi.com/download/data-sheet/pdf/bc817-40w-d.pdf) |
 
-***
-
 ## Inductors
 
 | Reference | Value | Package | Qty | Link |
@@ -78,8 +72,6 @@ All resistors used are **±5% tolerance** types. To minimize PCB size, SMD compo
 | L1 | 330µH | SMD 10.4×10.4 | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c370VPgx) |
 | L2-L5 | 22µH | SMD 7.3×7.3 | 4 | [AliExpress](https://s.click.aliexpress.com/e/_c38bJJMj) |
 | L6 | 2.2mH Power Inductor | THT 9.5mm | 1 | [AliExpress](https://s.click.aliexpress.com/e/_c44GKD0x) |
-
-***
 
 ## Connectors & Miscellaneous
 
