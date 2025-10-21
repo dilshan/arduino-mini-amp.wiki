@@ -1,5 +1,11 @@
 The Arduino Mini Amplifier PCB is designed using KiCad.  
 
+** Top side of the PCB**
+![PCB top view](images/mini-amp-pcb-top.png)
+
+** Bottom side of the PCB**
+![PCB bottom view](images/mini-amp-pcb-top.png)
+
 ## PCB Specifications
 
 - **Board dimensions:** 150.0 mm × 56.9 mm (approximately)  
