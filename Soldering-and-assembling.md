@@ -28,7 +28,10 @@ Follow the recommended order below to assemble the board safely and efficiently.
      - LCD display header  
      - Arduino Nano header pins  
 
-5. **Bluetooth Module**  
+5. **Bluetooth Module**
+
+     ![Soldered Bluetooth module](images/bluetooth-module.jpg)
+  
    - Use any *5V Bluetooth audio module* that provides *5 pins*:  
      - `+VCC`, `GND`, `LEFT`, `COM`, `RIGHT`  
    - Align the pins with the corresponding pads on the PCB.
