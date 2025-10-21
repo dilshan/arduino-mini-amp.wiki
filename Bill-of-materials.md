@@ -1,5 +1,3 @@
-# Bill of Materials (BoM)
-
 The following is the complete Bill of Materials (BoM) for the Arduino Mini Amplifier project.
 
 All resistors used are **±5% tolerance** types. To minimize PCB size, SMD components were used wherever possible, while still ensuring all parts remain commonly available and easy to source.
