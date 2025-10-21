@@ -1,5 +1,3 @@
-# Technical Specifications
-
 The Arduino Mini Amplifier is a compact, high-quality audio amplifier system that integrates *analog tone control*, *stereo audio processing*, and *Bluetooth streaming* into a single board.  
 
 It is built around the *Yamaha* YDA138 digital amplifier IC and the *Philips* TDA8425 tone control processor, both managed by an *ATmega328P* microcontroller running custom firmware.
