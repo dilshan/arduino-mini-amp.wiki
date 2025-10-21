@@ -1,4 +1,4 @@
-The Arduino Mini Amplifier PCB is designed using KiCad.  
+The Arduino Mini Amplifier PCB is designed using [KiCad](https://www.kicad.org/).  
 
 **Top side of the PCB**
 
@@ -21,6 +21,6 @@ The Arduino Mini Amplifier PCB is designed using KiCad.
 
 ## Ordering the PCB
 
-This project is sponsored by [PCBWay](https://www.pcbway.com). You can directly order the PCB from PCBWay using the shared project link or by uploading the Gerber files available in the [Releases](../../releases) section of this repository.
+This project is sponsored by [PCBWay](https://www.pcbway.com). You can directly order the PCB from PCBWay using the shared project link or by uploading the Gerber files available in the [Releases](https://github.com/dilshan/arduino-mini-amp/releases) section of this repository.
 
 If you prefer to fabricate it independently, simply download the provided Gerber package and submit it to your PCB manufacturer of choice using the specifications listed above.
