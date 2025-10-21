@@ -1,0 +1,18 @@
+The Arduino Mini Amplifier PCB is designed using KiCad.  
+
+## PCB Specifications
+
+- **Board dimensions:** 150.0 mm × 56.9 mm (approximately)  
+- **Board material:** FR4  
+- **Board thickness:** 1.6 mm  
+- **Copper thickness:** 1 oz  
+- **Number of layers:** 2
+- **PCB color:** Black  
+- **Layers:** 2-layer design  
+- **Surface finish:** HASL or ENIG
+
+## Ordering the PCB
+
+This project is sponsored by [PCBWay](https://www.pcbway.com). You can directly order the PCB from PCBWay using the shared project link or by uploading the Gerber files available in the [Releases](../../releases) section of this repository.
+
+If you prefer to fabricate it independently, simply download the provided Gerber package and submit it to your PCB manufacturer of choice using the specifications listed above.
