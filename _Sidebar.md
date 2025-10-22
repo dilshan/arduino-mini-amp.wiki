@@ -3,6 +3,7 @@
 * [Printed circuit board](/dilshan/arduino-mini-amp/wiki/Printed-circuit-board)
 * [Soldering and assembling](/dilshan/arduino-mini-amp/wiki/Soldering-and-assembling)
 * [Firmware](/dilshan/arduino-mini-amp/wiki/Firmware)
+* [Usage and menu system](/dilshan/arduino-mini-amp/wiki/Usage-and-menu-system)
 * [Specifications](/dilshan/arduino-mini-amp/wiki/Specifications)
 * [Schematic](/dilshan/arduino-mini-amp/blob/master/design/pc-amplifier.pdf)
 * [License](https://github.com/dilshan/arduino-mini-amp/wiki/License)
